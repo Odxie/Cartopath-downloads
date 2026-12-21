@@ -6,7 +6,7 @@ This repository distributes desktop packages. Cartopath helps developers explore
 
 ## Run Cartopath on a Mac with Electron
 
-[**Download Cartopath for Mac (.zip)**](https://github.com/Odxie/Cartopath-downloads/releases/download/1198158d6855/Cartopath-mac-electron.zip) · [SHA-256](https://github.com/Odxie/Cartopath-downloads/releases/download/1198158d6855/Cartopath-mac-electron.zip.sha256)
+[**Download Cartopath 0.1.1 for Mac (.zip)**](https://github.com/Odxie/Cartopath-downloads/releases/download/02e1cc7aa557/Cartopath-mac-electron.zip) · [SHA-256](https://github.com/Odxie/Cartopath-downloads/releases/download/02e1cc7aa557/Cartopath-mac-electron.zip.sha256)
 
 Use the link above for the app. GitHub’s green Code button downloads only this repository’s documentation.
 
